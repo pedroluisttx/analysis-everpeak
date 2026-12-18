@@ -17,7 +17,7 @@ El proyecto integra dos fuentes de datos complementarias:
 
 Haz clic en el siguiente botón:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_DEL_NOTEBOOK_EN_GITHUB)
+https://colab.research.google.com/drive/19hWZPvgTIZ1j9sy8Zyw7gYlEMYOPBR_b?usp=sharing
 
 O:
 
